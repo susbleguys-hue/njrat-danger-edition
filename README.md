@@ -1,10 +1,10 @@
-================================================================
+
  NJRAT 0.7D DANGER EDITION — ULTIMATE 2026 (NjRat_geo7.exe)
  SAFETY & CHANGE LOG
  Maintainer: TheRealBlox
  Built from: C:\Users\diwak\OneDrive\Desktop\njrat\
  Date: 2026-12-19
-================================================================
+
 
 
 1. SOURCE
